@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "sparse-linear-solver": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "python",
+        "-m",
+        "sparse_solver.mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "${CLAUDE_PROJECT_DIR}/src"
+      }
+    }
+  }
+}
